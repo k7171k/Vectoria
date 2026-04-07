@@ -1,0 +1,19 @@
+# CMake geçici dosyaları
+build/
+out/
+CMakeCache.txt
+CMakeFiles/
+CMakeSettings.json
+
+# Derleme çıktıları
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+*.pdb
+
+# IDE (VS Code, Visual Studio) dosyaları
+.vscode/
+.vs/
+bin/
